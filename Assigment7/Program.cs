@@ -1,7 +1,7 @@
 ﻿List <string> names = new List<string>();
 while(true)
 {
-    Console.WriteLine("press 1 to add a name \npress 2 to remove a name \npress 3 to display all names");
+    Console.WriteLine("press 1 to add a name \npress 2 to remove a name \npress 3 to display all names ");
     int choice = int.Parse(Console.ReadLine());
     switch (choice)
     {
